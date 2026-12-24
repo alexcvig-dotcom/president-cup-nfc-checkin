@@ -1,0 +1,168 @@
+{
+ "event": "2026總統盃無人機競賽決賽",
+ "note": "公開版：不含選手姓名。完整名單請由管理員在系統內匯入",
+ "teams": [
+  {
+   "category": "企業組",
+   "event_item": "無人機堆積木",
+   "id": 1,
+   "org": "台續有限公司",
+   "photo": "assets/01-基隆討海人.webp",
+   "team": "基隆討海人",
+   "member_count": 5
+  },
+  {
+   "category": "企業組",
+   "event_item": "無人機堆積木",
+   "id": 2,
+   "org": "臺灣希望創新股份有限公司",
+   "photo": "assets/02-你說的都隊.webp",
+   "team": "你說的都隊",
+   "member_count": 3
+  },
+  {
+   "category": "企業組",
+   "event_item": "無人機堆積木",
+   "id": 3,
+   "org": "臺灣希望創新股份有限公司",
+   "photo": "assets/03-無人能敵.webp",
+   "team": "無人能敵",
+   "member_count": 3
+  },
+  {
+   "category": "個人組",
+   "event_item": "無人機堆積木",
+   "id": 4,
+   "org": "",
+   "photo": "assets/04-TCY-YU.webp",
+   "team": "TCY-YU",
+   "member_count": 3
+  },
+  {
+   "category": "個人組",
+   "event_item": "無人機堆積木",
+   "id": 5,
+   "org": "",
+   "photo": "assets/05-TCY-COCONUT.webp",
+   "team": "TCY-COCONUT",
+   "member_count": 3
+  },
+  {
+   "category": "個人組",
+   "event_item": "無人機堆積木",
+   "id": 6,
+   "org": "",
+   "photo": "assets/06-TCY-STY.webp",
+   "team": "TCY-STY",
+   "member_count": 3
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機精準投放",
+   "id": 7,
+   "org": "海軍陸戰隊陸戰六六旅",
+   "photo": "assets/07-空投補給隊.webp",
+   "team": "空投補給隊",
+   "member_count": 2
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機精準投放",
+   "id": 8,
+   "org": "海軍陸戰隊陸戰六六旅",
+   "photo": "assets/08-永遠忠誠二隊.webp",
+   "team": "永遠忠誠二隊",
+   "member_count": 2
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機精準投放",
+   "id": 9,
+   "org": "陸軍司令部",
+   "photo": "assets/09-陸軍精實-A隊.webp",
+   "team": "陸軍精實-A隊",
+   "member_count": 2
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機精準投放",
+   "id": 10,
+   "org": "陸軍司令部",
+   "photo": "assets/10-陸軍精實-E隊.webp",
+   "team": "陸軍精實-E隊",
+   "member_count": 2
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機精準投放",
+   "id": 11,
+   "org": "陸軍司令部",
+   "photo": "assets/11-陸軍精實-D隊.webp",
+   "team": "陸軍精實-D隊",
+   "member_count": 2
+  },
+  {
+   "category": "",
+   "event_item": "無人機精準投放",
+   "id": 12,
+   "org": "國立虎尾科技大學 飛機工程系",
+   "photo": "assets/12-劍獅二隊.webp",
+   "team": "劍獅二隊",
+   "member_count": 5
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機避障賽",
+   "id": 13,
+   "org": "海軍陸戰隊陸戰六六旅",
+   "photo": "assets/13-陸戰五隊.webp",
+   "team": "陸戰五隊",
+   "member_count": 1
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機避障賽",
+   "id": 14,
+   "org": "海軍陸戰隊陸戰六六旅",
+   "photo": "assets/14-陸戰六隊.webp",
+   "team": "陸戰六隊",
+   "member_count": 1
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機避障賽",
+   "id": 15,
+   "org": "陸軍司令部",
+   "photo": "assets/15-陸軍忠誠-H隊.webp",
+   "team": "陸軍忠誠-H隊",
+   "member_count": 1
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機避障賽",
+   "id": 16,
+   "org": "陸軍司令部",
+   "photo": "assets/16-陸軍忠誠-I隊.webp",
+   "team": "陸軍忠誠-I隊",
+   "member_count": 1
+  },
+  {
+   "category": "公部門組",
+   "event_item": "無人機避障賽",
+   "id": 17,
+   "org": "海洋委員會海巡署B隊",
+   "photo": "assets/17-海巡署B隊.webp",
+   "team": "海巡署B隊",
+   "member_count": 5
+  },
+  {
+   "category": "個人組",
+   "event_item": "無人機避障賽",
+   "id": 18,
+   "org": "",
+   "photo": "assets/18-NOW-3.webp",
+   "team": "NOW-3",
+   "member_count": 3
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+name = "nfc-checkin-api"
+main = "src/index.js"
+compatibility_date = "2026-09-01"
+
+[vars]
+# GitHub Pages 網域。只寫到網域，不含 repo 路徑。多個用逗號分隔
+ALLOWED_ORIGIN = "https://alexcvig-dotcom.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "nfc-checkin"
+database_id = "PASTE-YOUR-D1-DATABASE-ID"
+
+# 以下兩個是密鑰，不可寫在這裡，請用 wrangler secret put 設定：
+#   SESSION_SECRET  簽發登入憑證用的長亂數
+#   ADMIN_CODE      第一位管理員的登入碼（至少 16 字）
